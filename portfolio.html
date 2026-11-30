@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uma Vinay Kumar Kandimalla – AI Builder & Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Uma Vinay Kumar Kandimalla, B.Tech CS student at KL University building health-tech, machine learning and full-stack projects.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Crect width=%27100%27 height=%27100%27 rx=%2724%27 fill=%27%23050505%27/%3E%3Ctext x=%2750%27 y=%2770%27 font-size=%2765%27 text-anchor=%27middle%27 fill=%27%23FF1E1E%27 font-family=%27Arial%27 font-weight=%27bold%27%3EU%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#FF1E1E;--void:#050505;--glass:rgba(18,18,18,.65);--bd:rgba(255,30,30,.25);--bd2:rgba(255,30,30,.75);--mut:#a1a1aa;--glow:0 0 25px rgba(255,30,30,.45);color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--void);color:#fff;font:400 16px/1.65 "Space Grotesk","Segoe UI",sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(800px 500px at 15% 0,rgba(110,0,0,.5),transparent 70%),radial-gradient(700px 500px at 95% 60%,rgba(255,30,30,.12),transparent 70%)}
+#cv{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header,footer{position:relative;z-index:2}
+a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.lab{font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+#pre{position:fixed;inset:0;z-index:50;background:var(--void);display:grid;place-items:center;text-align:center;padding:24px;transition:opacity .7s,transform .7s}
+#pre p{font:600 clamp(14px,2.6vw,22px)/1.5 Unbounded,sans-serif;letter-spacing:.25em;text-transform:uppercase;animation:track 2.2s ease-out both}
+@keyframes track{from{letter-spacing:.05em;opacity:0}40%{opacity:1}to{letter-spacing:.28em}}
+#pre.done{opacity:0;transform:scale(1.08);pointer-events:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:rgba(0,0,0,.6);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,30,30,.15)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.brand{font:800 15px Unbounded,sans-serif;letter-spacing:.06em;white-space:nowrap}.brand i{color:var(--red);font-style:normal}
+nav{display:flex;gap:28px}nav a{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}nav a:hover{color:#fff}
+.pill{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:999px;padding:11px 22px;font:600 12px "Space Grotesk",sans-serif;letter-spacing:.18em;text-transform:uppercase;cursor:pointer;box-shadow:var(--glow);transition:transform .2s}.pill:hover{transform:translateY(-2px)}
+.out{display:inline-block;border:1px solid var(--bd2);border-radius:999px;padding:11px 22px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;background:rgba(18,18,18,.65);backdrop-filter:blur(10px)}.out:hover{box-shadow:var(--glow)}
+.big{padding:14px 30px}
+.g{background:var(--glass);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--bd);border-radius:22px;transition:border-color .25s,box-shadow .25s,transform .25s}.g:hover{border-color:var(--bd2);box-shadow:var(--glow)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:72px 24px 56px}
+.badge{display:inline-block;border:1px solid var(--bd2);border-radius:999px;padding:6px 16px;color:var(--red);margin-bottom:22px}
+h1{font:800 clamp(38px,7vw,76px)/1.02 Unbounded,sans-serif;text-transform:uppercase;letter-spacing:.02em;text-shadow:0 0 30px rgba(255,30,30,.35)}
+.tag{margin:22px 0 30px;font-size:18px;color:#d4d4d8;max-width:30em}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.vis{position:relative;aspect-ratio:1;max-width:460px;margin-left:auto;width:100%}
+.vis .back{position:absolute;inset:8%;border-radius:50%;background:radial-gradient(circle,#FF1E1E 0,#6E0000 55%,transparent 72%);filter:blur(8px)}
+.vis svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 10px rgba(255,30,30,.8))}
+.hx1{transform-origin:100px 100px;animation:spin 40s linear infinite}.hx2{transform-origin:100px 100px;animation:spin 28s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ph{background:url("photo.jpeg") center top/cover}
+.vis .ph{position:absolute;inset:14%;border-radius:50%;transition:transform .15s}
+.vis svg,.vis .back{transition:transform .15s}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:0 auto}
+.m{padding:30px 24px;text-align:center;border-top:2px solid var(--red)}.m b{display:block;font:800 clamp(34px,5vw,52px) Unbounded,sans-serif;text-shadow:0 0 24px rgba(255,30,30,.4)}.m span{color:var(--mut)}
+section{padding:96px 0}
+h2{font:800 clamp(28px,5vw,52px)/1.1 Unbounded,sans-serif;text-transform:uppercase;letter-spacing:.03em}h2 .d,.dot{color:var(--red);text-shadow:var(--glow)}
+.sub{color:var(--mut);margin:12px 0 40px}
+.pg{perspective:1200px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pc{display:block;overflow:hidden;will-change:transform;transform-style:preserve-3d}
+.th{aspect-ratio:16/9;display:grid;place-items:center;font:800 44px Unbounded,sans-serif;color:rgba(255,255,255,.9);background:linear-gradient(135deg,#6E0000,#1a0000 60%,#FF1E1E)}
+.pc:nth-child(2) .th{background:linear-gradient(200deg,#FF1E1E,#1a0000 55%,#6E0000)}.pc:nth-child(3) .th{background:linear-gradient(160deg,#2a0000,#6E0000 50%,#FF5a1E)}.pc:nth-child(4) .th{background:linear-gradient(320deg,#6E0000,#0a0000 60%,#FF1E1E)}.pc:nth-child(5) .th{background:linear-gradient(90deg,#3a0000,#FF1E1E)}
+.pb{padding:20px 22px 24px}.pb em{font-style:normal;color:var(--red);border:1px solid var(--bd2);border-radius:999px;padding:2px 12px;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.pb h3{margin:12px 0 6px;font-size:18px}.pb p{color:var(--mut);font-size:14px}
+.ab{display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:center;padding:48px;position:relative;overflow:hidden}
+.ab::before{content:"";position:absolute;top:-120px;left:-120px;width:320px;height:320px;background:radial-gradient(circle,rgba(255,30,30,.35),transparent 70%)}
+.ab>*{position:relative}.ab p{color:#d4d4d8;margin-bottom:16px}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.tags span{background:rgba(110,0,0,.35);border:1px solid var(--bd);color:#ffb4b4;border-radius:999px;padding:4px 14px;font-size:13px}
+.pf{transform:rotate(2deg);border:2px solid var(--red);border-radius:20px;overflow:hidden;box-shadow:var(--glow),0 20px 40px rgba(0,0,0,.6);aspect-ratio:4/5;position:relative}
+.pf .ph{position:absolute;inset:0;background-size:112% auto;background-position:50% 12%}
+.acc{max-width:820px;margin:0 auto}
+details.g{margin-bottom:14px}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:16px;padding:20px 26px}summary::-webkit-details-marker{display:none}
+summary h3{flex:1;font:600 16px Unbounded,sans-serif;letter-spacing:.04em}
+summary .c{color:var(--red);font-weight:600;text-shadow:var(--glow);font-size:14px;white-space:nowrap}
+summary::after{content:"";width:9px;height:9px;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg);transition:transform .25s;margin:0 4px 4px}details[open] summary::after{transform:rotate(225deg);margin-bottom:-4px}
+details .tags{margin:0;padding:0 26px 24px}
+.sk{display:grid;grid-template-columns:1fr 1fr;gap:18px}.sk .g{padding:26px}.sk h3{font-size:17px;max-width:75%}.sk p{color:var(--mut);font-size:14px;margin-top:8px}
+.lv{position:absolute;top:22px;right:22px;border:1px solid var(--red);color:var(--red);border-radius:999px;padding:2px 12px;font-size:11px;letter-spacing:.16em;box-shadow:var(--glow)}.sk .g{position:relative}
+.ar{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin-top:40px}
+.tile{width:80px;height:80px;display:grid;place-items:center;font:800 22px Unbounded,sans-serif;border-radius:18px;transition:transform .25s,box-shadow .25s}.tile:hover{transform:translateY(-8px);box-shadow:0 14px 30px rgba(255,30,30,.5)}
+.tw{text-align:center}.tw small{display:block;margin-top:10px;color:var(--mut);font-size:12px}
+.ct{max-width:680px;margin:0 auto;padding:36px;border-color:var(--bd2);box-shadow:var(--glow);text-align:center}
+.ct .row{display:grid;grid-template-columns:1fr 1fr;gap:16px;text-align:left}
+label{display:block;text-align:left;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);margin-bottom:16px}
+input,textarea{display:block;width:100%;margin-top:8px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:13px 16px;color:#fff;font:inherit;font-size:15px}textarea{min-height:130px;resize:vertical}
+#toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--red);color:#fff;border-radius:999px;padding:10px 22px;font-size:13px;opacity:0;transition:.3s;z-index:60;pointer-events:none}#toast.on{opacity:1;transform:translate(-50%,0)}
+footer{border-top:1px solid rgba(255,30,30,.15);padding:28px 0 40px;color:var(--mut);font-size:13px}footer .w{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}footer nav{gap:20px}
+@media (max-width:860px){header nav{display:none}.hero,.ab{grid-template-columns:1fr}.hero{padding-top:48px}.vis{margin:0 auto;max-width:340px}.pg{grid-template-columns:1fr}.cards3{grid-template-columns:1fr}.sk{grid-template-columns:1fr}.ab{padding:28px}section{padding:64px 0}.ct .row{grid-template-columns:1fr}.pf{max-width:300px;margin:0 auto}}
+</style>
+</head>
+<body>
+<canvas id="cv" aria-hidden="true"></canvas>
+<div id="pre"><p>The builder and the AI developer you need</p></div>
+<div id="toast" role="status">Email copied</div>
+
+<header><div class="w"><a class="brand" href="#top">UMA VINAY<i>.</i></a>
+<nav><a href="#projects">Projects</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></nav>
+<a class="pill" href="#contact">Let’s talk</a></div></header>
+
+<main id="top">
+<div class="w hero" id="hero">
+<div>
+<span class="badge lab">AI Builder • Full-Stack Developer</span>
+<h1>Uma Vinay Kumar Kandimalla</h1>
+<p class="tag">I build software where code meets health: ML on medical images, genomics tools for doctors, and backends for disaster response.</p>
+<div class="btns"><a class="pill big" href="#projects">View projects</a><a class="out big" href="#contact">Contact me</a><a class="out big" href="resume.pdf" download>Download resume</a></div>
+</div>
+<div class="vis" id="vis"><div class="back"></div>
+<svg viewBox="0 0 200 200" fill="none" stroke="#FF1E1E" aria-hidden="true"><polygon class="hx1" points="100,6 182,53 182,147 100,194 18,147 18,53" stroke-width="1.6"/><polygon class="hx2" points="100,24 166,62 166,138 100,176 34,138 34,62" stroke-width=".8" opacity=".7"/></svg>
+<div class="ph" role="img" aria-label="Portrait of Uma Vinay Kumar Kandimalla"></div></div>
+</div>
+
+<div class="w"><div class="cards3">
+<div class="g m"><b data-to="1914">0</b><span class="lab">Peak CodeChef rating</span></div>
+<div class="g m"><b data-to="25">0</b><span class="lab">Certifications</span></div>
+<div class="g m"><b data-to="500" data-sfx="+">0</b><span class="lab">Students at my largest event</span></div>
+</div></div>
+
+<section id="projects"><div class="w">
+<h2>Projects<span class="d">.</span></h2><p class="sub lab">Selected research & engineering work</p>
+<div class="pg" id="pg">
+<a class="g pc" href="https://helixrx-pgx.streamlit.app" target="_blank" rel="noopener"><div class="th">Rx</div><div class="pb"><em>Health-tech</em><h3>HelixRx</h3><p>Clinical pharmacogenomics platform in Python and Streamlit. Screens drug–gene interactions against CPIC and FDA guidelines. Open the live app ↗</p></div></a>
+<div class="g pc"><div class="th">CV</div><div class="pb"><em>Computer vision</em><h3>Retinal disease screening</h3><p>CNN pipeline that classifies fundus photographs for conditions like diabetic retinopathy, tuned to reduce false negatives.</p></div></div>
+<div class="g pc"><div class="th">API</div><div class="pb"><em>Smart India Hackathon</em><h3>Urban flood nowcasting</h3><p>REST and ETL pipelines for live weather data, with ML waterlogging risk models and zone alerts.</p></div></div>
+<div class="g pc"><div class="th">TB</div><div class="pb"><em>Research</em><h3>Tuberculosis modeling</h3><p>Genomic and phenotypic analysis of resistance markers in M. tuberculosis, plus rural MedTech research.</p></div></div>
+<div class="g pc"><div class="th">UI</div><div class="pb"><em>Frontend</em><h3>Amazon clone and Bubble Cart</h3><p>Responsive shopping sites with live filters and checkout, built in plain JavaScript.</p></div></div>
+</div></div></section>
+
+<section id="about"><div class="w">
+<div class="g ab"><div>
+<h2>About Uma Vinay<span class="d">.</span></h2><div style="height:22px"></div>
+<p>I’m a B.Tech Computer Science student at KL University, graduating in 2029, building where healthcare meets technology. I’m Secretary of the Health & Wellbeing Council at the Student Activity Center and a research assistant at KL University.</p>
+<p>As Lead Intern in Public Health & Hygiene, I ran door-to-door surveys and awareness sessions for rural and semi-urban households and schoolchildren. I’m looking for internships in health-tech, data science and AI/ML.</p>
+<div class="tags"><span>Clinical AI</span><span>Machine learning</span><span>Data analysis</span><span>Pharmacogenomics</span><span>Public health</span><span>Competitive programming</span></div>
+</div><div class="pf"><div class="ph" role="img" aria-label="Framed portrait"></div></div></div>
+</div></section>
+
+<section id="skills"><div class="w">
+<h2>Technical skills<span class="d">.</span></h2><div style="height:36px"></div>
+<div class="sk">
+<div class="g"><span class="lv lab">Advanced</span><h3>Problem solving and DSA</h3><p>Algorithms and complexity analysis. CodeChef 3★ (1732, peak 1914).</p></div>
+<div class="g"><span class="lv lab">Proficient</span><h3>Python and machine learning</h3><p>Scikit-Learn, Pandas, NumPy, Matplotlib, Streamlit and Flask.</p></div>
+<div class="g"><span class="lv lab">Proficient</span><h3>Computer vision</h3><p>OpenCV and CNNs for medical image classification.</p></div>
+<div class="g"><span class="lv lab">Proficient</span><h3>Databases and SQL</h3><p>PostgreSQL and SQLite, with HackerRank SQL up to Advanced.</p></div>
+<div class="g"><span class="lv lab">Proficient</span><h3>Web development</h3><p>HTML, CSS, JavaScript, REST APIs, Git and GitHub Pages.</p></div>
+<div class="g"><span class="lv lab">Proficient</span><h3>Health data and genomics</h3><p>Pharmacogenomic datasets and bio-data analysis in Python.</p></div>
+</div></div></section>
+
+<section><div class="w" style="text-align:center">
+<h2>My arsenal<span class="d">.</span></h2>
+<div class="ar">
+<div class="tw"><div class="g tile">Py</div><small>Python</small></div>
+<div class="tw"><div class="g tile">JS</div><small>JavaScript</small></div>
+<div class="tw"><div class="g tile">SQL</div><small>SQL</small></div>
+<div class="tw"><div class="g tile">C++</div><small>C and C++</small></div>
+<div class="tw"><div class="g tile">Git</div><small>Git</small></div>
+<div class="tw"><div class="g tile">Lx</div><small>Linux</small></div>
+</div></div></section>
+
+<section id="certs"><div class="w">
+<div style="text-align:center"><h2>Certifications<span class="d">.</span></h2><p class="sub lab">25 credentials, 11 issuers</p></div>
+<div class="acc">
+<details class="g" open><summary><h3>HackerRank</h3><span class="c">8</span></summary><div class="tags"><span>Software Engineer (role)</span><span>Java (Basic)</span><span>JavaScript (Basic)</span><span>React (Basic)</span><span>R (Basic)</span><span>SQL (Basic)</span><span>SQL (Intermediate)</span><span>SQL (Advanced)</span></div></details>
+<details class="g"><summary><h3>Forage job simulations</h3><span class="c">3</span></summary><div class="tags"><span>Mastercard: Cybersecurity</span><span>Tata: Data Visualisation</span><span>Tata: GenAI Powered Data Analytics</span></div></details>
+<details class="g"><summary><h3>HP LIFE</h3><span class="c">4</span></summary><div class="tags"><span>AI for Beginners</span><span>Data Science & Analytics</span><span>Cybersecurity Awareness</span><span>Ambassador badge</span></div></details>
+<details class="g"><summary><h3>Cisco Networking Academy</h3><span class="c">2</span></summary><div class="tags"><span>Introduction to Cybersecurity</span><span>Linux Essentials</span></div></details>
+<details class="g"><summary><h3>CodeChef</h3><span class="c">2</span></summary><div class="tags"><span>Level Up: 1★ to 2★</span><span>Practice Strings</span></div></details>
+<details class="g"><summary><h3>IBM, Intel, Google and more</h3><span class="c">6</span></summary><div class="tags"><span><a href="https://www.credly.com/badges/144f4d5a-543e-44b9-8d10-ff1d58ecd194" target="_blank" rel="noopener">IBM: Cloud Computing Fundamentals ↗</a></span><span>Intel: AI for All</span><span>Google: Game On, Imagine the Impossible</span><span>Simplilearn: Prompt Engineering</span><span>SoloLearn: Introduction to Python</span><span>Adobe University Hackathon 2026, Round 1</span></div></details>
+</div></div></section>
+
+<section id="contact"><div class="w" style="text-align:center">
+<p class="lab" style="color:var(--red);margin-bottom:10px">Get in touch</p><h2>Contact<span class="d">.</span></h2><div style="height:36px"></div>
+<div class="g ct">
+<button class="out" id="cp" type="button" style="background:transparent;color:#fff;font-family:inherit;cursor:pointer;margin-bottom:28px">Email: umavinaykumar90815@gmail.com (copy)</button>
+<form id="f"><div class="row"><label>Your name<input name="n" required autocomplete="name"></label><label>Your email<input name="e" type="email" required autocomplete="email"></label></div>
+<label>Message & project scope<textarea name="m" required placeholder="Let’s build something remarkable together…"></textarea></label>
+<button class="pill big" id="sb" type="submit">Send message</button></form>
+</div></div></section>
+</main>
+
+<footer><div class="w"><span>© 2026 Uma Vinay Kumar Kandimalla</span>
+<nav><a href="https://github.com/umavinaykumar90815-code" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/uma-vinay-kumar-kandimalla-731053397/" target="_blank" rel="noopener">LinkedIn</a></nav></div></footer>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches,$=function(s){return document.querySelector(s)};
+setTimeout(function(){$('#pre').classList.add('done')},rm?300:2200);
+/* ember canvas */
+var cv=$('#cv'),x=cv.getContext('2d'),W,H,P=[];
+function rs(){W=cv.width=innerWidth;H=cv.height=innerHeight}rs();addEventListener('resize',rs);
+for(var i=0;i<55;i++)P.push({x:Math.random(),y:Math.random(),r:2+Math.random()*12,v:.00006+Math.random()*.00014,ph:Math.random()*6.28,a:.12+Math.random()*.3,c:Math.random()<.72?'255,30,30':'255,170,60'});
+function draw(t){x.clearRect(0,0,W,H);x.globalCompositeOperation='lighter';
+P.forEach(function(p){if(!rm){p.y-=p.v*(1+p.r/10);if(p.y<-.05)p.y=1.05}
+var px=(p.x+Math.sin(t*.0004+p.ph)*.025)*W,py=p.y*H,r=p.r*(1+Math.sin(t*.001+p.ph)*.1),g=x.createRadialGradient(px,py,0,px,py,r*2);
+g.addColorStop(0,'rgba('+p.c+','+p.a+')');g.addColorStop(1,'rgba('+p.c+',0)');x.fillStyle=g;x.beginPath();x.arc(px,py,r*2,0,6.283);x.fill()});
+if(!rm)requestAnimationFrame(draw)}
+requestAnimationFrame(draw);
+/* hero parallax */
+var vis=$('#vis');if(!rm)$('#hero').addEventListener('mousemove',function(e){var dx=(e.clientX/innerWidth-.5),dy=(e.clientY/innerHeight-.5);
+vis.querySelector('.ph').style.transform='translate('+dx*-18+'px,'+dy*-18+'px)';vis.querySelector('svg').style.transform='translate('+dx*14+'px,'+dy*14+'px)';vis.querySelector('.back').style.transform='translate('+dx*-8+'px,'+dy*-8+'px)'});
+/* rolling counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var el=e.target,to=+el.dataset.to,sf=el.dataset.sfx||'',t0=performance.now(),d=1400;
+(function f(n){var k=Math.min((n-t0)/d,1),e3=1-Math.pow(1-k,3);el.textContent=(k<1&&!rm?Math.round(to*e3):to)+sf;if(k<1&&!rm)requestAnimationFrame(f)})(t0)})},{threshold:.6});
+document.querySelectorAll('[data-to]').forEach(function(el){io.observe(el)});
+/* carousel arc to grid morph */
+var pg=$('#pg'),cs=[].slice.call(pg.children);
+function mo(){var r=pg.getBoundingClientRect(),p=rm?1:Math.max(0,Math.min(1,(innerHeight*.95-r.top)/(innerHeight*.55))),n=cs.length,wide=innerWidth>860;
+cs.forEach(function(c,i){var k=i-(n-1)/2,q=1-p;c.style.transform=wide?'rotateY('+(-k*20*q)+'deg) translateZ('+(-Math.abs(k)*90*q)+'px) translateY('+(Math.abs(k)*26*q)+'px)':'none';c.style.opacity=.35+.65*p})}
+addEventListener('scroll',mo,{passive:true});addEventListener('resize',mo);mo();
+/* contact */
+var ts=$('#toast');function toast(m){ts.textContent=m;ts.classList.add('on');setTimeout(function(){ts.classList.remove('on')},2200)}
+$('#cp').addEventListener('click',function(){var n='umavinaykumar90815@gmail.com';
+try{navigator.clipboard.writeText(n).then(function(){toast('Email copied')},function(){toast(n)})}catch(e){toast(n)}});
+$('#f').addEventListener('submit',function(ev){ev.preventDefault();var d=new FormData(ev.target);
+location.href='mailto:umavinaykumar90815@gmail.com?subject='+encodeURIComponent('Portfolio inquiry from '+d.get('n'))+'&body='+encodeURIComponent('Name: '+d.get('n')+'\nEmail: '+d.get('e')+'\n\n'+d.get('m'));
+$('#sb').textContent='Opening your email app…';setTimeout(function(){$('#sb').textContent='Send message'},3000)});
+})();
+</script>
+</body>
+</html>
